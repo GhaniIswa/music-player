@@ -31,7 +31,8 @@ Press f to search, press enter to play, other keybind is present at the bottom (
 
 **Config**  
   
-You can change it's color with hex by creating "config" inside of it.
-`~/.config/music-player/`
+You can change it's color with hex by creating "config" inside of it.  
+`~/.config/music-player/`  
+There is an examples in examples/config.
   
 Tested on Arch Linux, should work on other Linux distros.
