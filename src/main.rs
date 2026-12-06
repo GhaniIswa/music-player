@@ -115,6 +115,13 @@ fn main() -> std::io::Result<()> {
             let _ = kill_mpv();
         }
     });
+    std::thread::spawn(|| loop {
+        std::thread::sleep(Duration::from_secs(1));
+        if std::fs::File::open("/dev/tty").is_err() {
+            kill_mpv();
+            std::process::exit(0);
+        }
+    });
 
     let mut songs = load_history();
     let mut selected = 0;
